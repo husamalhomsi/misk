@@ -42,10 +42,13 @@ The directories and files in here are:
     Source code in the C programming language. Each source file is a program,
     and each header is a library.
 
-  LICENSE.txt
-    The license under which everything else is licensed.
+  LICENSE
+    Terms and conditions for use, reproduction, and distribution.
 
-  README.txt
+  NOTICE
+    Copyright notice.
+
+  README
     This file.
 
 To get started, see add/build.sh.
