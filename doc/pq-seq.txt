@@ -1,5 +1,5 @@
 NAME
-  pq-seq - write PQ q-sequences to text files
+  pq-seq - print PQ q-sequences
 
 SYNOPSIS
   pq-seq
@@ -7,18 +7,7 @@ SYNOPSIS
 DESCRIPTION
   PQ q-sequences are described at https://husamalhomsi.net/pq-images.
 
-  The sequences are nonnegative integers less than 2 raised to 32, separated by
-  spaces, and written to the following files:
-
-    p32q0.pq-seq.txt
-    p32q1.pq-seq.txt
-    p32q3.pq-seq.txt
-    p32q7.pq-seq.txt
-    p32q15.pq-seq.txt
-    p32q31.pq-seq.txt
-    p32q63.pq-seq.txt
-    p32q127.pq-seq.txt
-    p32q255.pq-seq.txt
+  The sequences are nonnegative integers less than 2 raised to 32.
 
   The first four sequences correspond to the following sequences in the On-Line
   Encyclopedia of Integer Sequences (OEIS):
@@ -27,10 +16,6 @@ DESCRIPTION
     https://oeis.org/A171476
     https://oeis.org/A171499
     https://oeis.org/A171472
-
-EXIT STATUS
-  1 if opening a file fails;
-  0 otherwise;
 
 SEE ALSO
   pq-fb.txt, pq-png.txt

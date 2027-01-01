@@ -11,10 +11,7 @@ echo "Outputting"
 cd ../out/
 
 midi      > midi.txt
+pq-seq    > pq-seq.txt
 printable > printable.txt
-
-cd pq-seq/
-
-pq-seq
 
 echo "Done"
